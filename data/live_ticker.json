@@ -1,62 +1,62 @@
 {
-  "fetchedAt": "2026-12-01T03:27:17Z",
+  "fetchedAt": "2026-12-02T11:30:50Z",
   "source": "yahoo-v8-chart",
-  "vixTermRatio": 0.9704,
+  "vixTermRatio": 0.9485,
   "tickers": [
     {
       "symbol": "SPY",
-      "price": 732.92,
-      "prev": 728.3200073242188,
-      "time": 1796072400,
+      "price": 739.05,
+      "prev": 732.9199829101562,
+      "time": 1796158800,
       "state": null
     },
     {
       "symbol": "QQQ",
-      "price": 658.15,
-      "prev": 650.989990234375,
-      "time": 1796072401,
+      "price": 670.01,
+      "prev": 658.1500244140625,
+      "time": 1796158801,
       "state": null
     },
     {
       "symbol": "DIA",
-      "price": 507.43,
-      "prev": 507.6000061035156,
-      "time": 1796072400,
+      "price": 509.16,
+      "prev": 507.42999267578125,
+      "time": 1796158800,
       "state": null
     },
     {
       "symbol": "IWM",
-      "price": 273.6,
-      "prev": 273.7900085449219,
-      "time": 1796072400,
+      "price": 275.52,
+      "prev": 273.6000061035156,
+      "time": 1796158800,
       "state": null
     },
     {
       "symbol": "^VIX",
-      "price": 21.96,
-      "prev": 23.809999465942383,
-      "time": 1796073301,
+      "price": 19.71,
+      "prev": 19.260000228881836,
+      "time": 1796210146,
       "state": null
     },
     {
       "symbol": "^VIX3M",
-      "price": 22.63,
-      "prev": 23.81999969482422,
-      "time": 1796073301,
+      "price": 20.78,
+      "prev": 22.6299991607666,
+      "time": 1796159701,
       "state": null
     },
     {
       "symbol": "^TNX",
-      "price": 4.923,
-      "prev": 4.935999870300293,
-      "time": 1796068793,
+      "price": 5.054,
+      "prev": 4.922999858856201,
+      "time": 1796155195,
       "state": null
     },
     {
       "symbol": "DX-Y.NYB",
-      "price": 104.341,
-      "prev": 104.38999938964844,
-      "time": 1796095035,
+      "price": 104.727,
+      "prev": 104.72000122070312,
+      "time": 1796210447,
       "state": null
     }
   ]
