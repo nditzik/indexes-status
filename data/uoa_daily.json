@@ -4,459 +4,499 @@
     "minVolOi": 3.0
   },
   "symbols": {
-    "CVS": {
+    "SMCI": {
+      "dir": "Put",
+      "volOiMax": 81.9,
+      "totalPremium": 648758,
+      "callPremium": 0,
+      "putPremium": 648758,
+      "contracts": 1
+    },
+    "BAC": {
       "dir": "Call",
-      "volOiMax": 95.1,
-      "totalPremium": 7469910,
-      "callPremium": 7469910,
+      "volOiMax": 43.4,
+      "totalPremium": 2046478,
+      "callPremium": 2046478,
+      "putPremium": 0,
+      "contracts": 2
+    },
+    "WMT": {
+      "dir": "Call",
+      "volOiMax": 37.4,
+      "totalPremium": 33065147,
+      "callPremium": 33065147,
+      "putPremium": 0,
+      "contracts": 2
+    },
+    "MNST": {
+      "dir": "Put",
+      "volOiMax": 20.9,
+      "totalPremium": 411220,
+      "callPremium": 0,
+      "putPremium": 411220,
+      "contracts": 1
+    },
+    "UAL": {
+      "dir": "Call",
+      "volOiMax": 17.2,
+      "totalPremium": 12417666,
+      "callPremium": 9499530,
+      "putPremium": 2918136,
+      "contracts": 2
+    },
+    "DELL": {
+      "dir": "Put",
+      "volOiMax": 16.6,
+      "totalPremium": 5939090,
+      "callPremium": 0,
+      "putPremium": 5939090,
+      "contracts": 1
+    },
+    "CVNA": {
+      "dir": "Call",
+      "volOiMax": 15.5,
+      "totalPremium": 2230902,
+      "callPremium": 2230902,
       "putPremium": 0,
       "contracts": 1
     },
-    "GE": {
+    "DAL": {
       "dir": "Call",
-      "volOiMax": 64.8,
-      "totalPremium": 10569595,
-      "callPremium": 6707100,
-      "putPremium": 3862495,
-      "contracts": 2
+      "volOiMax": 14.2,
+      "totalPremium": 11790495,
+      "callPremium": 8334861,
+      "putPremium": 3455634,
+      "contracts": 4
     },
-    "CSCO": {
+    "VZ": {
       "dir": "Call",
-      "volOiMax": 39.3,
-      "totalPremium": 3679305,
-      "callPremium": 3679305,
+      "volOiMax": 13.3,
+      "totalPremium": 202300,
+      "callPremium": 202300,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "AVGO": {
+      "dir": "Call",
+      "volOiMax": 13.1,
+      "totalPremium": 43428000,
+      "callPremium": 43428000,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "DHR": {
+      "dir": "Put",
+      "volOiMax": 12.6,
+      "totalPremium": 1383480,
+      "callPremium": 0,
+      "putPremium": 1383480,
+      "contracts": 1
+    },
+    "SNDK": {
+      "dir": "Call",
+      "volOiMax": 11.5,
+      "totalPremium": 20590480,
+      "callPremium": 19746105,
+      "putPremium": 844375,
+      "contracts": 6
+    },
+    "NVDA": {
+      "dir": "Put",
+      "volOiMax": 11.5,
+      "totalPremium": 18583318,
+      "callPremium": 3721360,
+      "putPremium": 14861958,
+      "contracts": 4
+    },
+    "TSLA": {
+      "dir": "Call",
+      "volOiMax": 11.0,
+      "totalPremium": 8216870,
+      "callPremium": 8216870,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "MSFT": {
+      "dir": "Call",
+      "volOiMax": 10.9,
+      "totalPremium": 95794842,
+      "callPremium": 95794842,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "MU": {
+      "dir": "Put",
+      "volOiMax": 10.0,
+      "totalPremium": 76296080,
+      "callPremium": 0,
+      "putPremium": 76296080,
+      "contracts": 3
+    },
+    "GIS": {
+      "dir": "Put",
+      "volOiMax": 10.0,
+      "totalPremium": 510045,
+      "callPremium": 0,
+      "putPremium": 510045,
+      "contracts": 1
+    },
+    "AAPL": {
+      "dir": "Call",
+      "volOiMax": 9.4,
+      "totalPremium": 1835560,
+      "callPremium": 1835560,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "ADBE": {
+      "dir": "Call",
+      "volOiMax": 8.5,
+      "totalPremium": 965020,
+      "callPremium": 965020,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "INTC": {
+      "dir": "Put",
+      "volOiMax": 8.3,
+      "totalPremium": 451775,
+      "callPremium": 0,
+      "putPremium": 451775,
+      "contracts": 1
+    },
+    "BKR": {
+      "dir": "Call",
+      "volOiMax": 8.3,
+      "totalPremium": 928620,
+      "callPremium": 928620,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "AMZN": {
+      "dir": "Put",
+      "volOiMax": 7.9,
+      "totalPremium": 305020,
+      "callPremium": 0,
+      "putPremium": 305020,
+      "contracts": 1
+    },
+    "NFLX": {
+      "dir": "Call",
+      "volOiMax": 7.6,
+      "totalPremium": 390600,
+      "callPremium": 390600,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "OXY": {
+      "dir": "Call",
+      "volOiMax": 7.5,
+      "totalPremium": 13475925,
+      "callPremium": 13475925,
       "putPremium": 0,
       "contracts": 3
     },
-    "COIN": {
-      "dir": "Put",
-      "volOiMax": 33.9,
-      "totalPremium": 3315410,
-      "callPremium": 0,
-      "putPremium": 3315410,
+    "JPM": {
+      "dir": "Call",
+      "volOiMax": 7.5,
+      "totalPremium": 3788090,
+      "callPremium": 2267780,
+      "putPremium": 1520310,
       "contracts": 2
     },
-    "BA": {
-      "dir": "Call",
-      "volOiMax": 27.7,
-      "totalPremium": 26898400,
-      "callPremium": 21369400,
-      "putPremium": 5529000,
-      "contracts": 3
+    "VLO": {
+      "dir": "Put",
+      "volOiMax": 7.2,
+      "totalPremium": 3535500,
+      "callPremium": 0,
+      "putPremium": 3535500,
+      "contracts": 1
     },
     "ORCL": {
       "dir": "Call",
-      "volOiMax": 17.5,
-      "totalPremium": 13506452,
-      "callPremium": 13506452,
+      "volOiMax": 6.2,
+      "totalPremium": 12682945,
+      "callPremium": 12682945,
       "putPremium": 0,
       "contracts": 3
     },
-    "MDT": {
+    "SWK": {
+      "dir": "Call",
+      "volOiMax": 5.9,
+      "totalPremium": 432810,
+      "callPremium": 432810,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "MRNA": {
       "dir": "Put",
-      "volOiMax": 14.9,
-      "totalPremium": 196200,
+      "volOiMax": 5.7,
+      "totalPremium": 7070666,
       "callPremium": 0,
-      "putPremium": 196200,
+      "putPremium": 7070666,
+      "contracts": 2
+    },
+    "SPG": {
+      "dir": "Call",
+      "volOiMax": 5.7,
+      "totalPremium": 19887860,
+      "callPremium": 19887860,
+      "putPremium": 0,
+      "contracts": 4
+    },
+    "BA": {
+      "dir": "Put",
+      "volOiMax": 5.5,
+      "totalPremium": 1633976,
+      "callPremium": 0,
+      "putPremium": 1633976,
+      "contracts": 1
+    },
+    "UBER": {
+      "dir": "Put",
+      "volOiMax": 5.3,
+      "totalPremium": 297399,
+      "callPremium": 0,
+      "putPremium": 297399,
+      "contracts": 2
+    },
+    "BLDR": {
+      "dir": "Call",
+      "volOiMax": 5.3,
+      "totalPremium": 354270,
+      "callPremium": 354270,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "GS": {
+      "dir": "Call",
+      "volOiMax": 5.1,
+      "totalPremium": 1769040,
+      "callPremium": 1769040,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "CEG": {
+      "dir": "Put",
+      "volOiMax": 4.9,
+      "totalPremium": 839342,
+      "callPremium": 0,
+      "putPremium": 839342,
+      "contracts": 1
+    },
+    "IBM": {
+      "dir": "Call",
+      "volOiMax": 4.9,
+      "totalPremium": 1684020,
+      "callPremium": 1684020,
+      "putPremium": 0,
+      "contracts": 1
+    },
+    "LEN": {
+      "dir": "Put",
+      "volOiMax": 4.8,
+      "totalPremium": 552900,
+      "callPremium": 0,
+      "putPremium": 552900,
+      "contracts": 1
+    },
+    "LULU": {
+      "dir": "Put",
+      "volOiMax": 4.5,
+      "totalPremium": 1562750,
+      "callPremium": 0,
+      "putPremium": 1562750,
+      "contracts": 1
+    },
+    "BBY": {
+      "dir": "Put",
+      "volOiMax": 4.5,
+      "totalPremium": 2600692,
+      "callPremium": 874247,
+      "putPremium": 1726445,
+      "contracts": 3
+    },
+    "USB": {
+      "dir": "Put",
+      "volOiMax": 4.1,
+      "totalPremium": 352956,
+      "callPremium": 0,
+      "putPremium": 352956,
       "contracts": 1
     },
     "KO": {
       "dir": "Call",
-      "volOiMax": 14.2,
-      "totalPremium": 3042000,
-      "callPremium": 3042000,
+      "volOiMax": 4.1,
+      "totalPremium": 871850,
+      "callPremium": 871850,
       "putPremium": 0,
       "contracts": 1
     },
-    "UPS": {
+    "F": {
       "dir": "Call",
-      "volOiMax": 12.5,
-      "totalPremium": 2399754,
-      "callPremium": 2399754,
+      "volOiMax": 3.9,
+      "totalPremium": 80878,
+      "callPremium": 80878,
       "putPremium": 0,
       "contracts": 1
     },
-    "AMGN": {
+    "CVS": {
       "dir": "Put",
-      "volOiMax": 12.1,
-      "totalPremium": 532672,
+      "volOiMax": 3.9,
+      "totalPremium": 622500,
       "callPremium": 0,
-      "putPremium": 532672,
-      "contracts": 2
-    },
-    "CMCSA": {
-      "dir": "Call",
-      "volOiMax": 10.9,
-      "totalPremium": 2383755,
-      "callPremium": 2383755,
-      "putPremium": 0,
-      "contracts": 2
-    },
-    "BRK.B": {
-      "dir": "Call",
-      "volOiMax": 9.9,
-      "totalPremium": 2562250,
-      "callPremium": 2562250,
-      "putPremium": 0,
+      "putPremium": 622500,
       "contracts": 1
     },
-    "HPQ": {
+    "AMD": {
       "dir": "Call",
-      "volOiMax": 9.0,
-      "totalPremium": 26758115,
-      "callPremium": 26758115,
+      "volOiMax": 3.8,
+      "totalPremium": 2324240,
+      "callPremium": 2324240,
       "putPremium": 0,
-      "contracts": 3
-    },
-    "CI": {
-      "dir": "Put",
-      "volOiMax": 8.9,
-      "totalPremium": 568320,
-      "callPremium": 0,
-      "putPremium": 568320,
-      "contracts": 1
-    },
-    "META": {
-      "dir": "Call",
-      "volOiMax": 8.3,
-      "totalPremium": 14647360,
-      "callPremium": 14647360,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "ROST": {
-      "dir": "Put",
-      "volOiMax": 7.9,
-      "totalPremium": 1733360,
-      "callPremium": 0,
-      "putPremium": 1733360,
-      "contracts": 1
-    },
-    "CCL": {
-      "dir": "Put",
-      "volOiMax": 7.8,
-      "totalPremium": 117500,
-      "callPremium": 0,
-      "putPremium": 117500,
       "contracts": 1
     },
     "AKAM": {
       "dir": "Call",
-      "volOiMax": 7.6,
-      "totalPremium": 932400,
-      "callPremium": 932400,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "SNDK": {
-      "dir": "Put",
-      "volOiMax": 7.0,
-      "totalPremium": 40226951,
-      "callPremium": 16120201,
-      "putPremium": 24106750,
-      "contracts": 7
-    },
-    "UBER": {
-      "dir": "Call",
-      "volOiMax": 6.7,
-      "totalPremium": 1544248,
-      "callPremium": 1544248,
-      "putPremium": 0,
-      "contracts": 2
-    },
-    "MU": {
-      "dir": "Put",
-      "volOiMax": 6.7,
-      "totalPremium": 105153263,
-      "callPremium": 2565355,
-      "putPremium": 102587908,
-      "contracts": 3
-    },
-    "AAPL": {
-      "dir": "Put",
-      "volOiMax": 6.1,
-      "totalPremium": 6032955,
-      "callPremium": 0,
-      "putPremium": 6032955,
-      "contracts": 2
-    },
-    "TSLA": {
-      "dir": "Call",
-      "volOiMax": 5.8,
-      "totalPremium": 66528445,
-      "callPremium": 66528445,
-      "putPremium": 0,
-      "contracts": 6
-    },
-    "MSFT": {
-      "dir": "Call",
-      "volOiMax": 5.7,
-      "totalPremium": 37166410,
-      "callPremium": 37166410,
-      "putPremium": 0,
-      "contracts": 3
-    },
-    "CRWD": {
-      "dir": "Call",
-      "volOiMax": 5.5,
-      "totalPremium": 6616753,
-      "callPremium": 6616753,
-      "putPremium": 0,
-      "contracts": 2
-    },
-    "ALB": {
-      "dir": "Put",
-      "volOiMax": 5.4,
-      "totalPremium": 2354600,
-      "callPremium": 0,
-      "putPremium": 2354600,
-      "contracts": 2
-    },
-    "GOOGL": {
-      "dir": "Call",
-      "volOiMax": 5.2,
-      "totalPremium": 1783125,
-      "callPremium": 1783125,
+      "volOiMax": 3.6,
+      "totalPremium": 2871800,
+      "callPremium": 2871800,
       "putPremium": 0,
       "contracts": 1
     },
     "C": {
       "dir": "Put",
-      "volOiMax": 5.1,
-      "totalPremium": 440132,
-      "callPremium": 166012,
-      "putPremium": 274120,
-      "contracts": 2
-    },
-    "NFLX": {
-      "dir": "Call",
-      "volOiMax": 4.8,
-      "totalPremium": 251445,
-      "callPremium": 251445,
-      "putPremium": 0,
-      "contracts": 2
-    },
-    "INTC": {
-      "dir": "Call",
-      "volOiMax": 4.6,
-      "totalPremium": 335808,
-      "callPremium": 335808,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "DIS": {
-      "dir": "Call",
-      "volOiMax": 4.5,
-      "totalPremium": 375102,
-      "callPremium": 375102,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "APH": {
-      "dir": "Call",
-      "volOiMax": 4.4,
-      "totalPremium": 1078155,
-      "callPremium": 1078155,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "SNPS": {
-      "dir": "Put",
-      "volOiMax": 4.2,
-      "totalPremium": 129675,
+      "volOiMax": 3.4,
+      "totalPremium": 199775,
       "callPremium": 0,
-      "putPremium": 129675,
+      "putPremium": 199775,
       "contracts": 1
     },
-    "COF": {
+    "CRH": {
       "dir": "Call",
-      "volOiMax": 4.1,
-      "totalPremium": 757200,
-      "callPremium": 757200,
+      "volOiMax": 3.3,
+      "totalPremium": 618640,
+      "callPremium": 618640,
       "putPremium": 0,
       "contracts": 1
     },
-    "ARE": {
+    "HD": {
       "dir": "Put",
-      "volOiMax": 4.0,
-      "totalPremium": 555900,
+      "volOiMax": 3.3,
+      "totalPremium": 106952,
       "callPremium": 0,
-      "putPremium": 555900,
+      "putPremium": 106952,
       "contracts": 1
     },
-    "NVDA": {
+    "COIN": {
       "dir": "Put",
-      "volOiMax": 4.0,
-      "totalPremium": 186770522,
-      "callPremium": 83885072,
-      "putPremium": 102885450,
-      "contracts": 4
-    },
-    "UAL": {
-      "dir": "Put",
-      "volOiMax": 3.9,
-      "totalPremium": 570000,
+      "volOiMax": 3.3,
+      "totalPremium": 38350,
       "callPremium": 0,
-      "putPremium": 570000,
-      "contracts": 1
-    },
-    "PANW": {
-      "dir": "Call",
-      "volOiMax": 3.8,
-      "totalPremium": 21038584,
-      "callPremium": 21038584,
-      "putPremium": 0,
-      "contracts": 2
-    },
-    "ARES": {
-      "dir": "Put",
-      "volOiMax": 3.7,
-      "totalPremium": 1299870,
-      "callPremium": 0,
-      "putPremium": 1299870,
-      "contracts": 1
-    },
-    "CAT": {
-      "dir": "Call",
-      "volOiMax": 3.6,
-      "totalPremium": 494130,
-      "callPremium": 494130,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "ANET": {
-      "dir": "Call",
-      "volOiMax": 3.5,
-      "totalPremium": 603360,
-      "callPremium": 603360,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "IBM": {
-      "dir": "Call",
-      "volOiMax": 3.5,
-      "totalPremium": 3325226,
-      "callPremium": 3325226,
-      "putPremium": 0,
+      "putPremium": 38350,
       "contracts": 1
     },
     "BKNG": {
       "dir": "Put",
-      "volOiMax": 3.4,
-      "totalPremium": 735090,
+      "volOiMax": 3.3,
+      "totalPremium": 825790,
       "callPremium": 0,
-      "putPremium": 735090,
+      "putPremium": 825790,
       "contracts": 1
     },
-    "SMCI": {
-      "dir": "Call",
-      "volOiMax": 3.3,
-      "totalPremium": 627120,
-      "callPremium": 627120,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "FTNT": {
-      "dir": "Call",
-      "volOiMax": 3.3,
-      "totalPremium": 85215,
-      "callPremium": 85215,
-      "putPremium": 0,
-      "contracts": 1
-    },
-    "GOOG": {
+    "LUV": {
       "dir": "Call",
       "volOiMax": 3.2,
-      "totalPremium": 2858801,
-      "callPremium": 2858801,
+      "totalPremium": 1042846,
+      "callPremium": 1042846,
       "putPremium": 0,
-      "contracts": 1
+      "contracts": 2
     },
-    "VST": {
+    "ELV": {
       "dir": "Call",
-      "volOiMax": 3.2,
-      "totalPremium": 4341825,
-      "callPremium": 4341825,
+      "volOiMax": 3.1,
+      "totalPremium": 722437,
+      "callPremium": 722437,
       "putPremium": 0,
       "contracts": 1
     },
-    "BAC": {
+    "PLTR": {
       "dir": "Put",
       "volOiMax": 3.0,
-      "totalPremium": 101388,
+      "totalPremium": 8846430,
       "callPremium": 0,
-      "putPremium": 101388,
+      "putPremium": 8846430,
       "contracts": 1
     }
   },
   "bySector": {
+    "IT": {
+      "callPremium": 185053892,
+      "putPremium": 107888466,
+      "net": 77165426,
+      "dir": "Call",
+      "count": 15
+    },
+    "FIN": {
+      "callPremium": 6083298,
+      "putPremium": 2111391,
+      "net": 3971907,
+      "dir": "Call",
+      "count": 6
+    },
+    "CS": {
+      "callPremium": 33936997,
+      "putPremium": 921265,
+      "net": 33015732,
+      "dir": "Call",
+      "count": 4
+    },
+    "CD": {
+      "callPremium": 30634404,
+      "putPremium": 11453627,
+      "net": 19180777,
+      "dir": "Call",
+      "count": 13
+    },
+    "COM": {
+      "callPremium": 592900,
+      "putPremium": 297399,
+      "net": 295501,
+      "dir": "Call",
+      "count": 3
+    },
     "HC": {
-      "callPremium": 7469910,
-      "putPremium": 1297192,
-      "net": 6172718,
+      "callPremium": 722437,
+      "putPremium": 9076646,
+      "net": -8354209,
+      "dir": "Put",
+      "count": 4
+    },
+    "ENE": {
+      "callPremium": 14404545,
+      "putPremium": 4374842,
+      "net": 10029703,
       "dir": "Call",
       "count": 4
     },
     "IND": {
-      "callPremium": 30970384,
-      "putPremium": 9391495,
-      "net": 21578889,
-      "dir": "Call",
-      "count": 4
-    },
-    "IT": {
-      "callPremium": 218323531,
-      "putPremium": 235742738,
-      "net": -17419207,
+      "callPremium": 432810,
+      "putPremium": 1633976,
+      "net": -1201166,
       "dir": "Put",
-      "count": 18
-    },
-    "FIN": {
-      "callPremium": 3485462,
-      "putPremium": 4990788,
-      "net": -1505326,
-      "dir": "Put",
-      "count": 6
-    },
-    "CS": {
-      "callPremium": 3042000,
-      "putPremium": 0,
-      "net": 3042000,
-      "dir": "Call",
-      "count": 1
-    },
-    "COM": {
-      "callPremium": 23843836,
-      "putPremium": 0,
-      "net": 23843836,
-      "dir": "Call",
-      "count": 7
-    },
-    "CD": {
-      "callPremium": 66528445,
-      "putPremium": 3155950,
-      "net": 63372495,
-      "dir": "Call",
-      "count": 5
-    },
-    "MAT": {
-      "callPremium": 0,
-      "putPremium": 2354600,
-      "net": -2354600,
-      "dir": "Put",
-      "count": 1
+      "count": 2
     },
     "RE": {
-      "callPremium": 0,
-      "putPremium": 555900,
-      "net": -555900,
-      "dir": "Put",
+      "callPremium": 19887860,
+      "putPremium": 0,
+      "net": 19887860,
+      "dir": "Call",
       "count": 1
     },
-    "ENE": {
-      "callPremium": 4341825,
+    "MAT": {
+      "callPremium": 618640,
       "putPremium": 0,
-      "net": 4341825,
+      "net": 618640,
       "dir": "Call",
       "count": 1
     }
