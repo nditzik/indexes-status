@@ -1255,5 +1255,16 @@
     "confidence": null,
     "coverage": null,
     "formulaVersion": "v6"
+  },
+  {
+    "date": "2026-12-14",
+    "tech": 26,
+    "breadth": 18,
+    "flow": 53,
+    "combined": 31,
+    "phase": "correction",
+    "confidence": null,
+    "coverage": null,
+    "formulaVersion": "v6"
   }
 ]
