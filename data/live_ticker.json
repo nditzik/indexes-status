@@ -1,62 +1,62 @@
 {
-  "fetchedAt": "2026-12-22T23:58:11Z",
+  "fetchedAt": "2026-12-23T19:25:36Z",
   "source": "yahoo-v8-chart",
-  "vixTermRatio": 0.8619,
+  "vixTermRatio": 0.8183,
   "tickers": [
     {
       "symbol": "SPY",
-      "price": 728.7,
-      "prev": 731.47998046875,
-      "time": 1797973200,
+      "price": 732.48,
+      "prev": 731.48,
+      "time": 1798053933,
       "state": null
     },
     {
       "symbol": "QQQ",
-      "price": 669.19,
-      "prev": 677.989990234375,
-      "time": 1797973200,
+      "price": 674.46,
+      "prev": 677.99,
+      "time": 1798053934,
       "state": null
     },
     {
       "symbol": "DIA",
-      "price": 497.12,
-      "prev": 497.3800048828125,
-      "time": 1797973200,
+      "price": 499.42,
+      "prev": 497.38,
+      "time": 1798053924,
       "state": null
     },
     {
       "symbol": "IWM",
-      "price": 265.58,
-      "prev": 267.5899963378906,
-      "time": 1797973200,
+      "price": 266.415,
+      "prev": 267.59,
+      "time": 1798053933,
       "state": null
     },
     {
       "symbol": "^VIX",
-      "price": 17.35,
-      "prev": 17.0,
-      "time": 1797974101,
+      "price": 15.81,
+      "prev": 17.35,
+      "time": 1798053016,
       "state": null
     },
     {
       "symbol": "^VIX3M",
-      "price": 20.13,
-      "prev": 19.889999389648438,
-      "time": 1797974101,
+      "price": 19.32,
+      "prev": 19.89,
+      "time": 1798053031,
       "state": null
     },
     {
       "symbol": "^TNX",
-      "price": 5.011,
-      "prev": 5.010000228881836,
-      "time": 1797969594,
+      "price": 5.028,
+      "prev": 5.011,
+      "time": 1798053026,
       "state": null
     },
     {
       "symbol": "DX-Y.NYB",
-      "price": 106.126,
-      "prev": 106.16000366210938,
-      "time": 1797980696,
+      "price": 106.35,
+      "prev": 106.109,
+      "time": 1798053334,
       "state": null
     }
   ]
