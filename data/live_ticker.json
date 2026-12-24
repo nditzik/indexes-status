@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T19:20:56Z",
+  "fetchedAt": "2026-12-24T23:37:16Z",
   "source": "yahoo-v8-chart",
   "vixTermRatio": 0.7921,
   "tickers": [
@@ -47,16 +47,16 @@
     },
     {
       "symbol": "^TNX",
-      "price": 5.03,
+      "price": 5.028,
       "prev": 5.0279998779296875,
-      "time": 1798139154,
+      "time": 1798142394,
       "state": null
     },
     {
       "symbol": "DX-Y.NYB",
       "price": 106.064,
       "prev": 106.37000274658203,
-      "time": 1798139447,
+      "time": 1798153474,
       "state": null
     }
   ]
