@@ -1343,5 +1343,16 @@
     "confidence": null,
     "coverage": null,
     "formulaVersion": "v6"
+  },
+  {
+    "date": "2026-12-24",
+    "tech": 84,
+    "breadth": 66,
+    "flow": 3,
+    "combined": 66,
+    "phase": "uptrend_pressure",
+    "confidence": null,
+    "coverage": null,
+    "formulaVersion": "v6"
   }
 ]
