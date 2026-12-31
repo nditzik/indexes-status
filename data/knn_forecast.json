@@ -1,14 +1,14 @@
 {
   "horizon": 20,
-  "hitRate": 0.892,
-  "coreHitRate": 0.477,
-  "maturedCount": 130,
-  "total": 150,
+  "hitRate": 0.893,
+  "coreHitRate": 0.481,
+  "maturedCount": 131,
+  "total": 151,
   "gapDates": [
     "2026-06-12",
     "2026-06-15"
   ],
-  "lowConfCount": 66,
+  "lowConfCount": 67,
   "series": [
     {
       "date": "2026-05-22",
@@ -1860,9 +1860,9 @@
       "fcQ25": -2.68,
       "fcQ75": 3.03,
       "fcMedian": 0.51,
-      "actual": null,
-      "hit": null,
-      "coreHit": null,
+      "actual": -0.98,
+      "hit": true,
+      "coreHit": true,
       "confidence": "low",
       "medDist": 1.51
     },
@@ -2131,6 +2131,20 @@
       "coreHit": null,
       "confidence": "low",
       "medDist": 1.08
+    },
+    {
+      "date": "2026-12-30",
+      "gap": false,
+      "fcMin": -5.38,
+      "fcMax": 8.53,
+      "fcQ25": -1.68,
+      "fcQ75": 5.27,
+      "fcMedian": 2.4,
+      "actual": null,
+      "hit": null,
+      "coreHit": null,
+      "confidence": "low",
+      "medDist": 0.93
     }
   ]
 }
