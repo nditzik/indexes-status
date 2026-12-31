@@ -1378,7 +1378,7 @@
     "coverage": null,
     "formulaVersion": "v6",
     "fwd5": -1.99,
-    "fwd20": null
+    "fwd20": -0.98
   },
   {
     "date": "2026-12-02",
@@ -1572,7 +1572,7 @@
     "confidence": null,
     "coverage": null,
     "formulaVersion": "v6",
-    "fwd5": null,
+    "fwd5": 0.18,
     "fwd20": null
   },
   {
@@ -1620,6 +1620,19 @@
     "breadth": 63,
     "flow": 56,
     "combined": 46,
+    "phase": "uptrend_pressure",
+    "confidence": null,
+    "coverage": null,
+    "formulaVersion": "v6",
+    "fwd5": null,
+    "fwd20": null
+  },
+  {
+    "date": "2026-12-30",
+    "tech": 36,
+    "breadth": 46,
+    "flow": 80,
+    "combined": 44,
     "phase": "uptrend_pressure",
     "confidence": null,
     "coverage": null,
