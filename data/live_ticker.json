@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T01:27:56Z",
+  "fetchedAt": "2027-01-01T20:38:21Z",
   "source": "yahoo-v8-chart",
   "vixTermRatio": 0.8934,
   "tickers": [
@@ -34,7 +34,7 @@
     {
       "symbol": "^VIX",
       "price": 17.69,
-      "prev": 16.81999969482422,
+      "prev": 17.69,
       "time": 1798751701,
       "state": null
     },
